@@ -1,2 +1,3 @@
-# Tetris-Game-of-Tralalero-Tralala-group
-With my co-members, James &amp; Tristan, we created a Tetris game... for grades. Enjoy, I guess. 
+# what??
+"Nepo Babies" is our group name. My co-members are Tristan & James.
+This is a Point of Sale or a cashiering system.
